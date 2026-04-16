@@ -1,0 +1,1168 @@
+{
+  "session_id": "20260416_013907",
+  "capture": {
+    "capture_id": 1,
+    "camera_id": "rover_cam",
+    "image_path": "capture_0001_rover_cam.png",
+    "position": {
+      "x": 0.2221832275390625,
+      "y": 0.0,
+      "z": 6.532470703125
+    },
+    "rotation": {
+      "x": 0.0,
+      "y": -21.43670654296875,
+      "z": 0.0
+    }
+  },
+  "assumptions": {
+    "euler_order": "xyz",
+    "yaw_only": true,
+    "yaw_left_positive": true,
+    "camera_y_down_flip": true,
+    "depth_units": "scaled_depth = raw_depth * depth_scale + depth_offset (raw_depth after optional invert)",
+    "monocular_depth_warning": "Depth Anything is relative depth unless calibrated."
+  },
+  "camera_intrinsics": {
+    "method": "from_fov",
+    "fov_deg": 60.0,
+    "fx": 1662.7687752661222,
+    "fy": 935.3074360871938,
+    "cx": 959.5,
+    "cy": 539.5,
+    "image_width": 1920,
+    "image_height": 1080
+  },
+  "depth": {
+    "invert_depth": true,
+    "depth_map_min": 0.0,
+    "depth_map_max": 255.0,
+    "scale": 0.08,
+    "offset": 0.0,
+    "sample_window": 2,
+    "depth_map": "/home/hcra/Data/aarav/da_test/depth_maps_aerial_test/capture_0001_rover_cam_depth.png"
+  },
+  "num_object_observations": 18,
+  "objects": [
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 0,
+      "label": "tree",
+      "score": 0.583885669708252,
+      "centroid_xy": [
+        1566.2074584960938,
+        400.91332972049713
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1566.2074584960938,
+        400.91332972049713
+      ],
+      "box_xyxy": [
+        1214.5086669921875,
+        0.1182854175567627,
+        1917.90625,
+        801.7083740234375
+      ],
+      "depth_sampled": 121.0,
+      "depth_raw": 134.0,
+      "depth_scaled": 10.72,
+      "world_position": {
+        "x": 7.780956540856818,
+        "y": 1.5884072424478957,
+        "z": 15.081336268597841
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 1,
+      "label": "tree",
+      "score": 0.46310561895370483,
+      "centroid_xy": [
+        761.2254028320312,
+        461.1715316772461
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        761.2254028320312,
+        461.1715316772461
+      ],
+      "box_xyxy": [
+        574.9506225585938,
+        178.7069549560547,
+        947.5001831054688,
+        743.6361083984375
+      ],
+      "depth_sampled": 84.0,
+      "depth_raw": 171.0,
+      "depth_scaled": 13.68,
+      "world_position": {
+        "x": 3.7034505450997783,
+        "y": 1.1456483775409436,
+        "z": 19.862293060857475
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 2,
+      "label": "tree",
+      "score": 0.44335705041885376,
+      "centroid_xy": [
+        198.65249967575073,
+        505.8560028076172
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        198.65249967575073,
+        505.8560028076172
+      ],
+      "box_xyxy": [
+        2.982916831970215,
+        306.7710876464844,
+        394.32208251953125,
+        704.94091796875
+      ],
+      "depth_sampled": 82.0,
+      "depth_raw": 173.0,
+      "depth_scaled": 13.84,
+      "world_position": {
+        "x": -0.6144589954162148,
+        "y": 0.4978394303059616,
+        "z": 21.729546332421926
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 3,
+      "label": "tree",
+      "score": 0.3854186534881592,
+      "centroid_xy": [
+        502.4610290527344,
+        503.6899719238281
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        502.4610290527344,
+        503.6899719238281
+      ],
+      "box_xyxy": [
+        363.4149169921875,
+        311.2376708984375,
+        641.5071411132812,
+        696.1422729492188
+      ],
+      "depth_sampled": 68.0,
+      "depth_raw": 187.0,
+      "depth_scaled": 14.96,
+      "world_position": {
+        "x": 1.86212387101138,
+        "y": 0.5727721167926106,
+        "z": 21.960391101288373
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 4,
+      "label": "tree",
+      "score": 0.3073374330997467,
+      "centroid_xy": [
+        1224.0313720703125,
+        596.6088562011719
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1224.0313720703125,
+        596.6088562011719
+      ],
+      "box_xyxy": [
+        1138.1475830078125,
+        534.858642578125,
+        1309.9151611328125,
+        658.3590698242188
+      ],
+      "depth_sampled": 52.0,
+      "depth_raw": 203.0,
+      "depth_scaled": 16.240000000000002,
+      "world_position": {
+        "x": 8.562372843108037,
+        "y": -0.9915967615813656,
+        "z": 20.70476807598922
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 5,
+      "label": "tree",
+      "score": 0.2789917290210724,
+      "centroid_xy": [
+        1192.5064086914062,
+        598.5287170410156
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1192.5064086914062,
+        598.5287170410156
+      ],
+      "box_xyxy": [
+        1141.3697509765625,
+        540.99853515625,
+        1243.64306640625,
+        656.0588989257812
+      ],
+      "depth_sampled": 51.0,
+      "depth_raw": 204.0,
+      "depth_scaled": 16.32,
+      "world_position": {
+        "x": 8.315446264577124,
+        "y": -1.0299807581339138,
+        "z": 20.88766563197586
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 6,
+      "label": "tree",
+      "score": 0.3125148415565491,
+      "centroid_xy": [
+        939.5180053710938,
+        570.2685394287109
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        939.5180053710938,
+        570.2685394287109
+      ],
+      "box_xyxy": [
+        880.8670043945312,
+        468.2082214355469,
+        998.1690063476562,
+        672.328857421875
+      ],
+      "depth_sampled": 56.0,
+      "depth_raw": 199.0,
+      "depth_scaled": 15.92,
+      "world_position": {
+        "x": 5.86243581486982,
+        "y": -0.5237156562704943,
+        "z": 21.42107548503988
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 7,
+      "label": "tree",
+      "score": 0.2770862281322479,
+      "centroid_xy": [
+        1268.283203125,
+        594.7990112304688
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1268.283203125,
+        594.7990112304688
+      ],
+      "box_xyxy": [
+        1228.8167724609375,
+        533.1434326171875,
+        1307.7496337890625,
+        656.45458984375
+      ],
+      "depth_sampled": 53.0,
+      "depth_raw": 202.0,
+      "depth_scaled": 16.16,
+      "world_position": {
+        "x": 8.921608193493059,
+        "y": -0.9554420151119877,
+        "z": 20.477774171783537
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 8,
+      "label": "tree",
+      "score": 0.25989973545074463,
+      "centroid_xy": [
+        1103.8320922851562,
+        570.2733154296875
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1103.8320922851562,
+        570.2733154296875
+      ],
+      "box_xyxy": [
+        1050.5137939453125,
+        486.07037353515625,
+        1157.150390625,
+        654.4762573242188
+      ],
+      "depth_sampled": 51.0,
+      "depth_raw": 204.0,
+      "depth_scaled": 16.32,
+      "world_position": {
+        "x": 7.505319985438568,
+        "y": -0.5369576766261063,
+        "z": 21.20574951729062
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 9,
+      "label": "tree",
+      "score": 0.2408619225025177,
+      "centroid_xy": [
+        970.822998046875,
+        567.8596649169922
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        970.822998046875,
+        567.8596649169922
+      ],
+      "box_xyxy": [
+        784.58154296875,
+        464.9432067871094,
+        1157.064453125,
+        670.776123046875
+      ],
+      "depth_sampled": 55.0,
+      "depth_raw": 200.0,
+      "depth_scaled": 16.0,
+      "world_position": {
+        "x": 6.171172527736022,
+        "y": -0.48513956070971925,
+        "z": 21.38580021636229
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 10,
+      "label": "tree",
+      "score": 0.292244553565979,
+      "centroid_xy": [
+        580.7972507476807,
+        461.46451568603516
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        580.7972507476807,
+        461.46451568603516
+      ],
+      "box_xyxy": [
+        0.8593940734863281,
+        179.82044982910156,
+        1160.735107421875,
+        743.1085815429688
+      ],
+      "depth_sampled": 75.0,
+      "depth_raw": 180.0,
+      "depth_scaled": 14.4,
+      "world_position": {
+        "x": 2.4322160519504177,
+        "y": 1.2014348766669447,
+        "z": 21.134934119852645
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 11,
+      "label": "tree",
+      "score": 0.241112619638443,
+      "centroid_xy": [
+        960.4439430236816,
+        401.66614615917206
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        960.4439430236816,
+        401.66614615917206
+      ],
+      "box_xyxy": [
+        0.7899856567382812,
+        0.3811204433441162,
+        1920.097900390625,
+        802.951171875
+      ],
+      "depth_sampled": 39.0,
+      "depth_raw": 216.0,
+      "depth_scaled": 17.28,
+      "world_position": {
+        "x": 6.546691080797281,
+        "y": 2.5465092037902575,
+        "z": 22.613487357713286
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 12,
+      "label": "church",
+      "score": 0.3403693437576294,
+      "centroid_xy": [
+        1109.6654052734375,
+        548.6237487792969
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1109.6654052734375,
+        548.6237487792969
+      ],
+      "box_xyxy": [
+        1053.023193359375,
+        450.01092529296875,
+        1166.3076171875,
+        647.236572265625
+      ],
+      "depth_sampled": 51.0,
+      "depth_raw": 204.0,
+      "depth_scaled": 16.32,
+      "world_position": {
+        "x": 7.558612983205776,
+        "y": -0.1591985419265328,
+        "z": 21.18482482415773
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 13,
+      "label": "tree",
+      "score": 0.23784755170345306,
+      "centroid_xy": [
+        62.046849966049194,
+        475.3290100097656
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        62.046849966049194,
+        475.3290100097656
+      ],
+      "box_xyxy": [
+        0.41308164596557617,
+        311.85888671875,
+        123.68061828613281,
+        638.7991333007812
+      ],
+      "depth_sampled": 85.0,
+      "depth_raw": 170.0,
+      "depth_scaled": 13.6,
+      "world_position": {
+        "x": -1.6399721739346687,
+        "y": 0.9330894101710402,
+        "z": 21.874361981858932
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 14,
+      "label": "tree",
+      "score": 0.23096489906311035,
+      "centroid_xy": [
+        1036.6615905761719,
+        580.0387878417969
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1036.6615905761719,
+        580.0387878417969
+      ],
+      "box_xyxy": [
+        984.0722045898438,
+        502.46923828125,
+        1089.2509765625,
+        657.6083374023438
+      ],
+      "depth_sampled": 52.0,
+      "depth_raw": 203.0,
+      "depth_scaled": 16.240000000000002,
+      "world_position": {
+        "x": 6.858958531144099,
+        "y": -0.7038861118275199,
+        "z": 21.373588057025273
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 15,
+      "label": "tree",
+      "score": 0.24764412641525269,
+      "centroid_xy": [
+        1368.4265747070312,
+        553.8892364501953
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1368.4265747070312,
+        553.8892364501953
+      ],
+      "box_xyxy": [
+        1248.1700439453125,
+        407.3843078613281,
+        1488.68310546875,
+        700.3941650390625
+      ],
+      "depth_sampled": 75.0,
+      "depth_raw": 180.0,
+      "depth_scaled": 14.4,
+      "world_position": {
+        "x": 8.781417191641467,
+        "y": -0.22153678767875837,
+        "z": 18.642015893196252
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 16,
+      "label": "tree",
+      "score": 0.20894411206245422,
+      "centroid_xy": [
+        1004.6952209472656,
+        582.7543640136719
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1004.6952209472656,
+        582.7543640136719
+      ],
+      "box_xyxy": [
+        972.6646118164062,
+        513.182861328125,
+        1036.725830078125,
+        652.3258666992188
+      ],
+      "depth_sampled": 52.0,
+      "depth_raw": 203.0,
+      "depth_scaled": 16.240000000000002,
+      "world_position": {
+        "x": 6.568346186436257,
+        "y": -0.7510374070377278,
+        "z": 21.487692618382546
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 17,
+      "label": "tree",
+      "score": 0.2497059553861618,
+      "centroid_xy": [
+        1039.5521240234375,
+        579.7883758544922
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1039.5521240234375,
+        579.7883758544922
+      ],
+      "box_xyxy": [
+        999.228515625,
+        502.1861877441406,
+        1079.875732421875,
+        657.3905639648438
+      ],
+      "depth_sampled": 52.0,
+      "depth_raw": 203.0,
+      "depth_scaled": 16.240000000000002,
+      "world_position": {
+        "x": 6.885236920348692,
+        "y": -0.6995381396881761,
+        "z": 21.36327024318161
+      }
+    }
+  ],
+  "dedupe_radius": 0.0,
+  "total_unique_objects": 18,
+  "objects_deduped": [
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 0,
+      "label": "tree",
+      "score": 0.583885669708252,
+      "centroid_xy": [
+        1566.2074584960938,
+        400.91332972049713
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1566.2074584960938,
+        400.91332972049713
+      ],
+      "box_xyxy": [
+        1214.5086669921875,
+        0.1182854175567627,
+        1917.90625,
+        801.7083740234375
+      ],
+      "depth_sampled": 121.0,
+      "depth_raw": 134.0,
+      "depth_scaled": 10.72,
+      "world_position": {
+        "x": 7.780956540856818,
+        "y": 1.5884072424478957,
+        "z": 15.081336268597841
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 1,
+      "label": "tree",
+      "score": 0.46310561895370483,
+      "centroid_xy": [
+        761.2254028320312,
+        461.1715316772461
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        761.2254028320312,
+        461.1715316772461
+      ],
+      "box_xyxy": [
+        574.9506225585938,
+        178.7069549560547,
+        947.5001831054688,
+        743.6361083984375
+      ],
+      "depth_sampled": 84.0,
+      "depth_raw": 171.0,
+      "depth_scaled": 13.68,
+      "world_position": {
+        "x": 3.7034505450997783,
+        "y": 1.1456483775409436,
+        "z": 19.862293060857475
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 2,
+      "label": "tree",
+      "score": 0.44335705041885376,
+      "centroid_xy": [
+        198.65249967575073,
+        505.8560028076172
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        198.65249967575073,
+        505.8560028076172
+      ],
+      "box_xyxy": [
+        2.982916831970215,
+        306.7710876464844,
+        394.32208251953125,
+        704.94091796875
+      ],
+      "depth_sampled": 82.0,
+      "depth_raw": 173.0,
+      "depth_scaled": 13.84,
+      "world_position": {
+        "x": -0.6144589954162148,
+        "y": 0.4978394303059616,
+        "z": 21.729546332421926
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 3,
+      "label": "tree",
+      "score": 0.3854186534881592,
+      "centroid_xy": [
+        502.4610290527344,
+        503.6899719238281
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        502.4610290527344,
+        503.6899719238281
+      ],
+      "box_xyxy": [
+        363.4149169921875,
+        311.2376708984375,
+        641.5071411132812,
+        696.1422729492188
+      ],
+      "depth_sampled": 68.0,
+      "depth_raw": 187.0,
+      "depth_scaled": 14.96,
+      "world_position": {
+        "x": 1.86212387101138,
+        "y": 0.5727721167926106,
+        "z": 21.960391101288373
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 4,
+      "label": "tree",
+      "score": 0.3073374330997467,
+      "centroid_xy": [
+        1224.0313720703125,
+        596.6088562011719
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1224.0313720703125,
+        596.6088562011719
+      ],
+      "box_xyxy": [
+        1138.1475830078125,
+        534.858642578125,
+        1309.9151611328125,
+        658.3590698242188
+      ],
+      "depth_sampled": 52.0,
+      "depth_raw": 203.0,
+      "depth_scaled": 16.240000000000002,
+      "world_position": {
+        "x": 8.562372843108037,
+        "y": -0.9915967615813656,
+        "z": 20.70476807598922
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 5,
+      "label": "tree",
+      "score": 0.2789917290210724,
+      "centroid_xy": [
+        1192.5064086914062,
+        598.5287170410156
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1192.5064086914062,
+        598.5287170410156
+      ],
+      "box_xyxy": [
+        1141.3697509765625,
+        540.99853515625,
+        1243.64306640625,
+        656.0588989257812
+      ],
+      "depth_sampled": 51.0,
+      "depth_raw": 204.0,
+      "depth_scaled": 16.32,
+      "world_position": {
+        "x": 8.315446264577124,
+        "y": -1.0299807581339138,
+        "z": 20.88766563197586
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 6,
+      "label": "tree",
+      "score": 0.3125148415565491,
+      "centroid_xy": [
+        939.5180053710938,
+        570.2685394287109
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        939.5180053710938,
+        570.2685394287109
+      ],
+      "box_xyxy": [
+        880.8670043945312,
+        468.2082214355469,
+        998.1690063476562,
+        672.328857421875
+      ],
+      "depth_sampled": 56.0,
+      "depth_raw": 199.0,
+      "depth_scaled": 15.92,
+      "world_position": {
+        "x": 5.86243581486982,
+        "y": -0.5237156562704943,
+        "z": 21.42107548503988
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 7,
+      "label": "tree",
+      "score": 0.2770862281322479,
+      "centroid_xy": [
+        1268.283203125,
+        594.7990112304688
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1268.283203125,
+        594.7990112304688
+      ],
+      "box_xyxy": [
+        1228.8167724609375,
+        533.1434326171875,
+        1307.7496337890625,
+        656.45458984375
+      ],
+      "depth_sampled": 53.0,
+      "depth_raw": 202.0,
+      "depth_scaled": 16.16,
+      "world_position": {
+        "x": 8.921608193493059,
+        "y": -0.9554420151119877,
+        "z": 20.477774171783537
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 8,
+      "label": "tree",
+      "score": 0.25989973545074463,
+      "centroid_xy": [
+        1103.8320922851562,
+        570.2733154296875
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1103.8320922851562,
+        570.2733154296875
+      ],
+      "box_xyxy": [
+        1050.5137939453125,
+        486.07037353515625,
+        1157.150390625,
+        654.4762573242188
+      ],
+      "depth_sampled": 51.0,
+      "depth_raw": 204.0,
+      "depth_scaled": 16.32,
+      "world_position": {
+        "x": 7.505319985438568,
+        "y": -0.5369576766261063,
+        "z": 21.20574951729062
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 9,
+      "label": "tree",
+      "score": 0.2408619225025177,
+      "centroid_xy": [
+        970.822998046875,
+        567.8596649169922
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        970.822998046875,
+        567.8596649169922
+      ],
+      "box_xyxy": [
+        784.58154296875,
+        464.9432067871094,
+        1157.064453125,
+        670.776123046875
+      ],
+      "depth_sampled": 55.0,
+      "depth_raw": 200.0,
+      "depth_scaled": 16.0,
+      "world_position": {
+        "x": 6.171172527736022,
+        "y": -0.48513956070971925,
+        "z": 21.38580021636229
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 10,
+      "label": "tree",
+      "score": 0.292244553565979,
+      "centroid_xy": [
+        580.7972507476807,
+        461.46451568603516
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        580.7972507476807,
+        461.46451568603516
+      ],
+      "box_xyxy": [
+        0.8593940734863281,
+        179.82044982910156,
+        1160.735107421875,
+        743.1085815429688
+      ],
+      "depth_sampled": 75.0,
+      "depth_raw": 180.0,
+      "depth_scaled": 14.4,
+      "world_position": {
+        "x": 2.4322160519504177,
+        "y": 1.2014348766669447,
+        "z": 21.134934119852645
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 11,
+      "label": "tree",
+      "score": 0.241112619638443,
+      "centroid_xy": [
+        960.4439430236816,
+        401.66614615917206
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        960.4439430236816,
+        401.66614615917206
+      ],
+      "box_xyxy": [
+        0.7899856567382812,
+        0.3811204433441162,
+        1920.097900390625,
+        802.951171875
+      ],
+      "depth_sampled": 39.0,
+      "depth_raw": 216.0,
+      "depth_scaled": 17.28,
+      "world_position": {
+        "x": 6.546691080797281,
+        "y": 2.5465092037902575,
+        "z": 22.613487357713286
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 12,
+      "label": "church",
+      "score": 0.3403693437576294,
+      "centroid_xy": [
+        1109.6654052734375,
+        548.6237487792969
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1109.6654052734375,
+        548.6237487792969
+      ],
+      "box_xyxy": [
+        1053.023193359375,
+        450.01092529296875,
+        1166.3076171875,
+        647.236572265625
+      ],
+      "depth_sampled": 51.0,
+      "depth_raw": 204.0,
+      "depth_scaled": 16.32,
+      "world_position": {
+        "x": 7.558612983205776,
+        "y": -0.1591985419265328,
+        "z": 21.18482482415773
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 13,
+      "label": "tree",
+      "score": 0.23784755170345306,
+      "centroid_xy": [
+        62.046849966049194,
+        475.3290100097656
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        62.046849966049194,
+        475.3290100097656
+      ],
+      "box_xyxy": [
+        0.41308164596557617,
+        311.85888671875,
+        123.68061828613281,
+        638.7991333007812
+      ],
+      "depth_sampled": 85.0,
+      "depth_raw": 170.0,
+      "depth_scaled": 13.6,
+      "world_position": {
+        "x": -1.6399721739346687,
+        "y": 0.9330894101710402,
+        "z": 21.874361981858932
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 14,
+      "label": "tree",
+      "score": 0.23096489906311035,
+      "centroid_xy": [
+        1036.6615905761719,
+        580.0387878417969
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1036.6615905761719,
+        580.0387878417969
+      ],
+      "box_xyxy": [
+        984.0722045898438,
+        502.46923828125,
+        1089.2509765625,
+        657.6083374023438
+      ],
+      "depth_sampled": 52.0,
+      "depth_raw": 203.0,
+      "depth_scaled": 16.240000000000002,
+      "world_position": {
+        "x": 6.858958531144099,
+        "y": -0.7038861118275199,
+        "z": 21.373588057025273
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 15,
+      "label": "tree",
+      "score": 0.24764412641525269,
+      "centroid_xy": [
+        1368.4265747070312,
+        553.8892364501953
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1368.4265747070312,
+        553.8892364501953
+      ],
+      "box_xyxy": [
+        1248.1700439453125,
+        407.3843078613281,
+        1488.68310546875,
+        700.3941650390625
+      ],
+      "depth_sampled": 75.0,
+      "depth_raw": 180.0,
+      "depth_scaled": 14.4,
+      "world_position": {
+        "x": 8.781417191641467,
+        "y": -0.22153678767875837,
+        "z": 18.642015893196252
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 16,
+      "label": "tree",
+      "score": 0.20894411206245422,
+      "centroid_xy": [
+        1004.6952209472656,
+        582.7543640136719
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1004.6952209472656,
+        582.7543640136719
+      ],
+      "box_xyxy": [
+        972.6646118164062,
+        513.182861328125,
+        1036.725830078125,
+        652.3258666992188
+      ],
+      "depth_sampled": 52.0,
+      "depth_raw": 203.0,
+      "depth_scaled": 16.240000000000002,
+      "world_position": {
+        "x": 6.568346186436257,
+        "y": -0.7510374070377278,
+        "z": 21.487692618382546
+      }
+    },
+    {
+      "capture_id": 1,
+      "camera_id": "rover_cam",
+      "image_path": "capture_0001_rover_cam.png",
+      "object_id": 17,
+      "label": "tree",
+      "score": 0.2497059553861618,
+      "centroid_xy": [
+        1039.5521240234375,
+        579.7883758544922
+      ],
+      "depth_anchor_xy": null,
+      "depth_sample_xy": [
+        1039.5521240234375,
+        579.7883758544922
+      ],
+      "box_xyxy": [
+        999.228515625,
+        502.1861877441406,
+        1079.875732421875,
+        657.3905639648438
+      ],
+      "depth_sampled": 52.0,
+      "depth_raw": 203.0,
+      "depth_scaled": 16.240000000000002,
+      "world_position": {
+        "x": 6.885236920348692,
+        "y": -0.6995381396881761,
+        "z": 21.36327024318161
+      }
+    }
+  ]
+}

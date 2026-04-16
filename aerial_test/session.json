@@ -1,0 +1,133 @@
+{
+    "sessionId": "20260416_013907",
+    "captures": [
+        {
+            "captureId": 0,
+            "cameraId": "rover_cam",
+            "imagePath": "capture_0000_rover_cam.png",
+            "position": {
+                "x": 0.6070709228515625,
+                "y": 0.0,
+                "z": -0.587432861328125
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": -17.60882568359375,
+                "z": 0.0
+            },
+            "timestamp": 1.6494396924972535
+        },
+        {
+            "captureId": 0,
+            "cameraId": "aerial_cam",
+            "imagePath": "capture_0000_aerial_cam.png",
+            "position": {
+                "x": 1.5295257568359376,
+                "y": 0.0,
+                "z": -3.58746337890625
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 1.140966773033142,
+                "z": 0.0
+            },
+            "timestamp": 1.6494396924972535
+        },
+        {
+            "captureId": 1,
+            "cameraId": "rover_cam",
+            "imagePath": "capture_0001_rover_cam.png",
+            "position": {
+                "x": 0.2221832275390625,
+                "y": 0.0,
+                "z": 6.532470703125
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": -21.43670654296875,
+                "z": 0.0
+            },
+            "timestamp": 5.478065490722656
+        },
+        {
+            "captureId": 1,
+            "cameraId": "aerial_cam",
+            "imagePath": "capture_0001_aerial_cam.png",
+            "position": {
+                "x": 1.0598297119140626,
+                "y": 0.0,
+                "z": 3.134674072265625
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": -2.196380615234375,
+                "z": 0.0
+            },
+            "timestamp": 5.478065490722656
+        },
+        {
+            "captureId": 2,
+            "cameraId": "rover_cam",
+            "imagePath": "capture_0002_rover_cam.png",
+            "position": {
+                "x": -4.296966552734375,
+                "y": 0.0,
+                "z": 21.322296142578126
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": -41.178192138671878,
+                "z": 0.0
+            },
+            "timestamp": 8.27684497833252
+        },
+        {
+            "captureId": 2,
+            "cameraId": "aerial_cam",
+            "imagePath": "capture_0002_aerial_cam.png",
+            "position": {
+                "x": -2.152679443359375,
+                "y": 0.0,
+                "z": 18.582275390625
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": -22.314849853515626,
+                "z": 0.0
+            },
+            "timestamp": 8.27684497833252
+        },
+        {
+            "captureId": 3,
+            "cameraId": "rover_cam",
+            "imagePath": "capture_0003_rover_cam.png",
+            "position": {
+                "x": -35.44355773925781,
+                "y": 0.0,
+                "z": 50.6649169921875
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": -80.64947509765625,
+                "z": 0.0
+            },
+            "timestamp": 12.966856002807618
+        },
+        {
+            "captureId": 3,
+            "cameraId": "aerial_cam",
+            "imagePath": "capture_0003_aerial_cam.png",
+            "position": {
+                "x": -31.747238159179689,
+                "y": 0.0,
+                "z": 50.189697265625
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": -62.313446044921878,
+                "z": 0.0
+            },
+            "timestamp": 12.966856002807618
+        }
+    ]
+}

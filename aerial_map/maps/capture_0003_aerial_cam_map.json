@@ -1,0 +1,495 @@
+{
+  "session_id": "20260416_013907",
+  "frame_key": "capture_0003_aerial_cam",
+  "capture": {
+    "capture_id": 3,
+    "camera_id": "aerial_cam",
+    "image_path": "capture_0003_aerial_cam.png",
+    "position": {
+      "x": -31.747238159179688,
+      "y": 0.0,
+      "z": 50.189697265625
+    },
+    "rotation": {
+      "x": 0.0,
+      "y": -62.313446044921875,
+      "z": 0.0
+    }
+  },
+  "camera_intrinsics": {
+    "method": "from_fov",
+    "fov_deg": 60.0,
+    "fx": 1662.7687752661222,
+    "fy": 935.3074360871938,
+    "cx": 959.5,
+    "cy": 539.5,
+    "image_width": 1920,
+    "image_height": 1080
+  },
+  "depth": {
+    "invert_depth": true,
+    "depth_map_min": 0.0,
+    "depth_map_max": 255.0,
+    "scale": 0.08,
+    "offset": 0.0,
+    "sample_window": 2,
+    "depth_map": "/home/hcra/Data/aarav/da_test/depth_maps_aerial_test/capture_0003_aerial_cam_depth.png"
+  },
+  "num_object_observations": 9,
+  "objects": [
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 0,
+      "label": "tree",
+      "score": 0.46745026111602783,
+      "centroid_xy": [
+        960.3005428314209,
+        536.5570557117462
+      ],
+      "depth_sampled": 114.0,
+      "depth_raw": 141.0,
+      "depth_scaled": 11.28,
+      "world_position": {
+        "x": -21.756244497982166,
+        "y": 0.03549251325358645,
+        "z": 55.42596264805438
+      },
+      "ground_position_xz": {
+        "x": -21.756244497982166,
+        "z": 55.42596264805438
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 1,
+      "label": "tree",
+      "score": 0.3470492959022522,
+      "centroid_xy": [
+        1496.5200805664062,
+        854.56103515625
+      ],
+      "depth_sampled": 242.0,
+      "depth_raw": 13.0,
+      "depth_scaled": 1.04,
+      "world_position": {
+        "x": -30.67025118560858,
+        "y": -0.3503270303647556,
+        "z": 50.375488860308344
+      },
+      "ground_position_xz": {
+        "x": -30.67025118560858,
+        "z": 50.375488860308344
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 2,
+      "label": "tree",
+      "score": 0.2230580449104309,
+      "centroid_xy": [
+        1747.8692016601562,
+        438.3115043640137
+      ],
+      "depth_sampled": 67.0,
+      "depth_raw": 188.0,
+      "depth_scaled": 15.040000000000001,
+      "world_position": {
+        "x": -15.11600756952252,
+        "y": 1.6271387520791165,
+        "z": 50.863346664753074
+      },
+      "ground_position_xz": {
+        "x": -15.11600756952252,
+        "z": 50.863346664753074
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 3,
+      "label": "tree",
+      "score": 0.2507835328578949,
+      "centroid_xy": [
+        1703.7906494140625,
+        275.1108980178833
+      ],
+      "depth_sampled": 60.0,
+      "depth_raw": 195.0,
+      "depth_scaled": 15.6,
+      "world_position": {
+        "x": -14.688905592213072,
+        "y": 4.409747888005156,
+        "z": 51.254622275903216
+      },
+      "ground_position_xz": {
+        "x": -14.688905592213072,
+        "z": 51.254622275903216
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 4,
+      "label": "tree",
+      "score": 0.2507946193218231,
+      "centroid_xy": [
+        1406.5348510742188,
+        231.42871618270874
+      ],
+      "depth_sampled": 48.0,
+      "depth_raw": 207.0,
+      "depth_scaled": 16.56,
+      "world_position": {
+        "x": -15.014691926258518,
+        "y": 5.4545278516728715,
+        "z": 53.94164905665517
+      },
+      "ground_position_xz": {
+        "x": -15.014691926258518,
+        "z": 53.94164905665517
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 5,
+      "label": "tree",
+      "score": 0.23969434201717377,
+      "centroid_xy": [
+        1578.691650390625,
+        219.78508949279785
+      ],
+      "depth_sampled": 34.0,
+      "depth_raw": 221.0,
+      "depth_scaled": 17.68,
+      "world_position": {
+        "x": -13.032499644715191,
+        "y": 6.04353114245996,
+        "z": 52.574473487213986
+      },
+      "ground_position_xz": {
+        "x": -13.032499644715191,
+        "z": 52.574473487213986
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 6,
+      "label": "tree",
+      "score": 0.24614974856376648,
+      "centroid_xy": [
+        1807.3528442382812,
+        475.9426383972168
+      ],
+      "depth_sampled": 101.0,
+      "depth_raw": 154.0,
+      "depth_scaled": 12.32,
+      "world_position": {
+        "x": -17.91900327436454,
+        "y": 0.8371864316850055,
+        "z": 50.35124544871294
+      },
+      "ground_position_xz": {
+        "x": -17.91900327436454,
+        "z": 50.35124544871294
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 7,
+      "label": "tree",
+      "score": 0.2373436689376831,
+      "centroid_xy": [
+        1403.9739990234375,
+        854.4788513183594
+      ],
+      "depth_sampled": 230.0,
+      "depth_raw": 25.0,
+      "depth_scaled": 2.0,
+      "world_position": {
+        "x": -29.7278304207962,
+        "y": -0.67353009110257,
+        "z": 50.645559088571034
+      },
+      "ground_position_xz": {
+        "x": -29.7278304207962,
+        "z": 50.645559088571034
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 8,
+      "label": "tree",
+      "score": 0.2031872421503067,
+      "centroid_xy": [
+        1200.0023803710938,
+        299.6226453781128
+      ],
+      "depth_sampled": 70.0,
+      "depth_raw": 185.0,
+      "depth_scaled": 14.8,
+      "world_position": {
+        "x": -17.647170872677858,
+        "y": 3.795741070183223,
+        "z": 55.17071726696339
+      },
+      "ground_position_xz": {
+        "x": -17.647170872677858,
+        "z": 55.17071726696339
+      }
+    }
+  ],
+  "dedupe_radius": 0.0,
+  "total_unique_objects": 9,
+  "objects_deduped": [
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 0,
+      "label": "tree",
+      "score": 0.46745026111602783,
+      "centroid_xy": [
+        960.3005428314209,
+        536.5570557117462
+      ],
+      "depth_sampled": 114.0,
+      "depth_raw": 141.0,
+      "depth_scaled": 11.28,
+      "world_position": {
+        "x": -21.756244497982166,
+        "y": 0.03549251325358645,
+        "z": 55.42596264805438
+      },
+      "ground_position_xz": {
+        "x": -21.756244497982166,
+        "z": 55.42596264805438
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 1,
+      "label": "tree",
+      "score": 0.3470492959022522,
+      "centroid_xy": [
+        1496.5200805664062,
+        854.56103515625
+      ],
+      "depth_sampled": 242.0,
+      "depth_raw": 13.0,
+      "depth_scaled": 1.04,
+      "world_position": {
+        "x": -30.67025118560858,
+        "y": -0.3503270303647556,
+        "z": 50.375488860308344
+      },
+      "ground_position_xz": {
+        "x": -30.67025118560858,
+        "z": 50.375488860308344
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 2,
+      "label": "tree",
+      "score": 0.2230580449104309,
+      "centroid_xy": [
+        1747.8692016601562,
+        438.3115043640137
+      ],
+      "depth_sampled": 67.0,
+      "depth_raw": 188.0,
+      "depth_scaled": 15.040000000000001,
+      "world_position": {
+        "x": -15.11600756952252,
+        "y": 1.6271387520791165,
+        "z": 50.863346664753074
+      },
+      "ground_position_xz": {
+        "x": -15.11600756952252,
+        "z": 50.863346664753074
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 3,
+      "label": "tree",
+      "score": 0.2507835328578949,
+      "centroid_xy": [
+        1703.7906494140625,
+        275.1108980178833
+      ],
+      "depth_sampled": 60.0,
+      "depth_raw": 195.0,
+      "depth_scaled": 15.6,
+      "world_position": {
+        "x": -14.688905592213072,
+        "y": 4.409747888005156,
+        "z": 51.254622275903216
+      },
+      "ground_position_xz": {
+        "x": -14.688905592213072,
+        "z": 51.254622275903216
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 4,
+      "label": "tree",
+      "score": 0.2507946193218231,
+      "centroid_xy": [
+        1406.5348510742188,
+        231.42871618270874
+      ],
+      "depth_sampled": 48.0,
+      "depth_raw": 207.0,
+      "depth_scaled": 16.56,
+      "world_position": {
+        "x": -15.014691926258518,
+        "y": 5.4545278516728715,
+        "z": 53.94164905665517
+      },
+      "ground_position_xz": {
+        "x": -15.014691926258518,
+        "z": 53.94164905665517
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 5,
+      "label": "tree",
+      "score": 0.23969434201717377,
+      "centroid_xy": [
+        1578.691650390625,
+        219.78508949279785
+      ],
+      "depth_sampled": 34.0,
+      "depth_raw": 221.0,
+      "depth_scaled": 17.68,
+      "world_position": {
+        "x": -13.032499644715191,
+        "y": 6.04353114245996,
+        "z": 52.574473487213986
+      },
+      "ground_position_xz": {
+        "x": -13.032499644715191,
+        "z": 52.574473487213986
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 6,
+      "label": "tree",
+      "score": 0.24614974856376648,
+      "centroid_xy": [
+        1807.3528442382812,
+        475.9426383972168
+      ],
+      "depth_sampled": 101.0,
+      "depth_raw": 154.0,
+      "depth_scaled": 12.32,
+      "world_position": {
+        "x": -17.91900327436454,
+        "y": 0.8371864316850055,
+        "z": 50.35124544871294
+      },
+      "ground_position_xz": {
+        "x": -17.91900327436454,
+        "z": 50.35124544871294
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 7,
+      "label": "tree",
+      "score": 0.2373436689376831,
+      "centroid_xy": [
+        1403.9739990234375,
+        854.4788513183594
+      ],
+      "depth_sampled": 230.0,
+      "depth_raw": 25.0,
+      "depth_scaled": 2.0,
+      "world_position": {
+        "x": -29.7278304207962,
+        "y": -0.67353009110257,
+        "z": 50.645559088571034
+      },
+      "ground_position_xz": {
+        "x": -29.7278304207962,
+        "z": 50.645559088571034
+      }
+    },
+    {
+      "frame_key": "capture_0003_aerial_cam",
+      "capture_id": 3,
+      "camera_id": "aerial_cam",
+      "image_path": "capture_0003_aerial_cam.png",
+      "object_id": 8,
+      "label": "tree",
+      "score": 0.2031872421503067,
+      "centroid_xy": [
+        1200.0023803710938,
+        299.6226453781128
+      ],
+      "depth_sampled": 70.0,
+      "depth_raw": 185.0,
+      "depth_scaled": 14.8,
+      "world_position": {
+        "x": -17.647170872677858,
+        "y": 3.795741070183223,
+        "z": 55.17071726696339
+      },
+      "ground_position_xz": {
+        "x": -17.647170872677858,
+        "z": 55.17071726696339
+      }
+    }
+  ]
+}
